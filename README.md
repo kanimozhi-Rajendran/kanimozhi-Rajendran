@@ -75,26 +75,6 @@ An AI-powered application that helps users discover government schemes based on 
 `React` `Tailwind CSS` `Node.js` `Express.js` `MongoDB` `Python` `Machine Learning`
 
 ---
-
-## 📍 NammaCovai
-
-A mobile application designed to help users explore places, services and useful information around Coimbatore.
-
-### Key Features
-
-* Location-based discovery
-* Place categories
-* Search and exploration
-* Place images
-* Mobile-friendly interface
-* API-based data integration
-
-### Tech Stack
-
-`React Native` `Expo` `Node.js` `Express.js` `MongoDB`
-
----
-
 ## 💼 SaaS CRM System
 
 A CRM application designed to manage leads, customers and sales workflows for businesses.
