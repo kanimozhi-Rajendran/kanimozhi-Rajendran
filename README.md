@@ -1,4 +1,4 @@
-# Hi, I'm Kanimozhi R 👋
+# Hi, I'm Kanimozhi R 
 
 ### AI & Data Science Student | Data Analytics | AI/ML | Software Development
 
@@ -272,28 +272,17 @@ I regularly practice programming and problem solving through competitive program
 - HackerRank
 
 ---
-
 # 🔗 Connect With Me
 
-\<p align="left">
+<p align="left">
+  <a href="https://www.linkedin.com/in/kanimozhi-r-86267437b/">LinkedIn</a> |
+  <a href="https://leetcode.com/u/kit28adb072/">LeetCode</a> |
+  <a href="https://www.codechef.com/users/kit28adb072">CodeChef</a> |
+  <a href="https://codeforces.com/profile/Kanimozhi_2007">Codeforces</a> |
+  <a href="mailto:kit28.24bad072@gmail.com">Email</a>
+</p>
 
-\<a href="[https://www.linkedin.com/in/kanimozhi-r-86267437b/](https://www.linkedin.com/in/kanimozhi-r-86267437b/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" /> \</a>
 
-\<a href="[https://leetcode.com/u/kit28adb072/](https://leetcode.com/u/kit28adb072/)">
-\<img src="[https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge\&logo=leetcode)" />
-\</a>
-
-\<a href="[https://www.codechef.com/users/kit28adb072](https://www.codechef.com/users/kit28adb072)">
-\<img src="[https://img.shields.io/badge/CodeChef-Profile-brown?style=for-the-badge&logo=codechef](https://img.shields.io/badge/CodeChef-Profile-brown?style=for-the-badge\&logo=codechef)" />
-\</a>
-
-\<a href="[https://codeforces.com/profile/Kanimozhi_2007](https://codeforces.com/profile/Kanimozhi_2007)">
-\<img src="[https://img.shields.io/badge/Codeforces-Profile-blue?style=for-the-badge&logo=codeforces](https://img.shields.io/badge/Codeforces-Profile-blue?style=for-the-badge\&logo=codeforces)" />
-\</a>
-
-\</p>
-
----
 
 # 📌 GitHub Goals
 
